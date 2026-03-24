@@ -1,0 +1,19 @@
+# Entornos
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datos
+/data/raw/
+/data/processed/
+/models/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Otros
+.DS_Store
+*.log

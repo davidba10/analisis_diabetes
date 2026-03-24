@@ -1,0 +1,8 @@
+# requirements.txt
+# Añade aquí las dependencias principales del proyecto
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
